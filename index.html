@@ -1,0 +1,3010 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OWERE HANNINGTON PATRICK | Strategic Communication Expert</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <style>
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+        :root {
+            --ink: #0E0E0E;
+            --ink-60: rgba(14,14,14,0.60);
+            --ink-30: rgba(14,14,14,0.30);
+            --ink-10: rgba(14,14,14,0.10);
+            --cream: #F8F4EF;
+            --parchment: #EDE9E2;
+            --terracotta: #C04D2A;
+            --terra-light: #E8694A;
+            --gold: #B8883A;
+            --sage: #6B7D5E;
+            --dark: #141210;
+            --dark-card: rgba(20,18,16,0.92);
+            --white: #FFFFFF;
+        }
+
+        html { scroll-behavior: smooth; }
+
+        body {
+            font-family: 'Outfit', sans-serif;
+            background: var(--cream);
+            color: var(--ink);
+            overflow-x: hidden;
+            cursor: default;
+        }
+
+        /* ─── CUSTOM SCROLLBAR ─── */
+        ::-webkit-scrollbar { width: 4px; }
+        ::-webkit-scrollbar-track { background: var(--cream); }
+        ::-webkit-scrollbar-thumb { background: var(--terracotta); border-radius: 4px; }
+
+        /* ─── NAV ─── */
+        nav {
+            position: fixed;
+            top: 0; left: 0; right: 0;
+            z-index: 1000;
+            padding: 0 3rem;
+            transition: all 0.5s ease;
+        }
+
+        nav.scrolled {
+            background: rgba(14,14,14,0.95);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(255,255,255,0.06);
+        }
+
+        .nav-inner {
+            max-width: 1440px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 1.4rem 0;
+            gap: 2rem;
+        }
+
+        .brand {
+            display: flex;
+            flex-direction: column;
+            gap: 0.2rem;
+        }
+
+        .brand-name {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.05rem;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            color: var(--white);
+            text-decoration: none;
+            line-height: 1;
+        }
+
+        .brand-title {
+            font-size: 0.68rem;
+            font-weight: 500;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--terra-light);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            font-size: 0.8rem;
+            font-weight: 500;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            color: rgba(255,255,255,0.65);
+            text-decoration: none;
+            transition: color 0.3s;
+            position: relative;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px; left: 0; right: 100%;
+            height: 1px;
+            background: var(--terracotta);
+            transition: right 0.3s ease;
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active { color: var(--white); }
+        .nav-links a:hover::after,
+        .nav-links a.active::after { right: 0; }
+
+        .nav-right {
+            display: flex;
+            align-items: center;
+            gap: 1.2rem;
+        }
+
+        .nav-socials {
+            display: flex;
+            gap: 0.5rem;
+            align-items: center;
+        }
+
+        .nav-socials a {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            border: 1px solid rgba(255,255,255,0.15);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: rgba(255,255,255,0.45);
+            text-decoration: none;
+            font-size: 0.75rem;
+            transition: all 0.3s ease;
+            background: rgba(255,255,255,0.04);
+        }
+
+        .nav-socials a:hover {
+            border-color: var(--terracotta);
+            color: var(--terra-light);
+            transform: translateY(-2px);
+            background: rgba(192,77,42,0.12);
+        }
+
+        /* ─── HERO SOCIALS ─── */
+        .hero-socials {
+            display: flex;
+            gap: 0.8rem;
+            margin-top: 2.5rem;
+            opacity: 0;
+            animation: riseIn 1s ease 1.1s forwards;
+        }
+
+        .hero-socials a {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            border: 1px solid rgba(255,255,255,0.18);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: rgba(255,255,255,0.5);
+            text-decoration: none;
+            font-size: 0.88rem;
+            transition: all 0.35s ease;
+            background: rgba(255,255,255,0.04);
+            backdrop-filter: blur(4px);
+        }
+
+        .hero-socials a:hover {
+            border-color: var(--terracotta);
+            color: var(--white);
+            background: rgba(192,77,42,0.2);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 24px rgba(192,77,42,0.25);
+        }
+
+        /* ─── BOOKING SOCIALS ─── */
+        .booking-socials {
+            display: flex;
+            gap: 0.6rem;
+            margin-top: 0.4rem;
+        }
+
+        .booking-socials a {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            border: 1px solid rgba(255,255,255,0.12);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: rgba(255,255,255,0.4);
+            text-decoration: none;
+            font-size: 0.82rem;
+            transition: all 0.3s ease;
+        }
+
+        .booking-socials a:hover {
+            border-color: var(--terracotta);
+            color: var(--terra-light);
+            transform: translateY(-2px);
+            background: rgba(192,77,42,0.1);
+        }
+
+        /* ═══════════════════════════════════════════════════════
+           SCROLL-TRIGGERED ANIMATION SYSTEM
+           ═══════════════════════════════════════════════════════ */
+
+        /* Base state — everything hidden until scroll triggers */
+        [data-animate] {
+            opacity: 0;
+            transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+            transition-property: opacity, transform;
+            will-change: opacity, transform;
+        }
+
+        [data-animate="fade-up"]       { transform: translateY(50px); }
+        [data-animate="fade-down"]     { transform: translateY(-40px); }
+        [data-animate="fade-left"]     { transform: translateX(-50px); }
+        [data-animate="fade-right"]    { transform: translateX(50px); }
+        [data-animate="fade-in"]       { transform: scale(0.97); }
+        [data-animate="zoom-in"]       { transform: scale(0.88); }
+        [data-animate="slide-up-sm"]   { transform: translateY(25px); }
+        [data-animate="flip-up"] {
+            transform: perspective(600px) rotateX(15deg) translateY(30px);
+        }
+
+        /* Animated state */
+        [data-animate].is-visible {
+            opacity: 1;
+            transform: none;
+        }
+
+        /* Duration variants */
+        [data-duration="fast"]   { transition-duration: 0.45s; }
+        [data-duration="normal"] { transition-duration: 0.65s; }
+        [data-duration="slow"]   { transition-duration: 0.9s; }
+        [data-duration="slower"] { transition-duration: 1.2s; }
+
+        /* Delay variants (stagger) */
+        [data-delay="0"]   { transition-delay: 0s; }
+        [data-delay="100"] { transition-delay: 0.1s; }
+        [data-delay="150"] { transition-delay: 0.15s; }
+        [data-delay="200"] { transition-delay: 0.2s; }
+        [data-delay="250"] { transition-delay: 0.25s; }
+        [data-delay="300"] { transition-delay: 0.3s; }
+        [data-delay="350"] { transition-delay: 0.35s; }
+        [data-delay="400"] { transition-delay: 0.4s; }
+        [data-delay="500"] { transition-delay: 0.5s; }
+        [data-delay="600"] { transition-delay: 0.6s; }
+        [data-delay="700"] { transition-delay: 0.7s; }
+        [data-delay="800"] { transition-delay: 0.8s; }
+
+        .nav-cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.65rem 1.4rem;
+            background: var(--terracotta);
+            color: var(--white) !important;
+            text-decoration: none;
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            border-radius: 4px;
+            transition: all 0.3s;
+        }
+
+        .nav-cta:hover {
+            background: var(--terra-light);
+            transform: translateY(-1px);
+        }
+
+        /* ─── HERO ─── */
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            align-items: flex-end;
+            overflow: hidden;
+            background: var(--dark);
+        }
+
+        .hero-bg {
+            position: absolute;
+            inset: 0;
+            background-image: url('https://images.unsplash.com/photo-1557804506-669a67965ba0?w=1920&q=90');
+            background-size: cover;
+            background-position: center 30%;
+            filter: brightness(0.35) saturate(0.8);
+            transform: scale(1.05);
+            transition: transform 8s ease;
+        }
+
+        .hero-bg.loaded { transform: scale(1); }
+
+        /* Grain overlay */
+        .hero-grain {
+            position: absolute;
+            inset: 0;
+            opacity: 0.04;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+        }
+
+        /* Diagonal gradient cut */
+        .hero-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(
+                160deg,
+                rgba(14,12,10,0.0) 0%,
+                rgba(14,12,10,0.5) 45%,
+                rgba(14,12,10,0.92) 100%
+            );
+        }
+
+        /* Left accent line */
+        .hero-line {
+            position: absolute;
+            left: 2.8rem;
+            top: 12rem;
+            bottom: 6rem;
+            width: 1px;
+            background: linear-gradient(180deg, transparent 0%, var(--terracotta) 30%, var(--terracotta) 70%, transparent 100%);
+            opacity: 0.5;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 1440px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 9rem 3rem 5rem 5rem;
+        }
+
+        .hero-eyebrow {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 2.2rem;
+            opacity: 0;
+            animation: riseIn 1s ease 0.3s forwards;
+        }
+
+        .hero-eyebrow .bar {
+            width: 40px;
+            height: 2px;
+            background: var(--terracotta);
+        }
+
+        .hero-eyebrow span {
+            font-size: 0.75rem;
+            font-weight: 600;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            color: var(--terra-light);
+        }
+
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(3.2rem, 7vw, 7rem);
+            font-weight: 900;
+            line-height: 1.0;
+            color: var(--white);
+            margin-bottom: 2rem;
+            opacity: 0;
+            animation: riseIn 1s ease 0.5s forwards;
+            max-width: 900px;
+        }
+
+        .hero h1 em {
+            font-style: italic;
+            color: var(--terra-light);
+        }
+
+        .hero-desc {
+            font-size: 1.15rem;
+            line-height: 1.8;
+            color: rgba(255,255,255,0.65);
+            max-width: 540px;
+            margin-bottom: 3rem;
+            opacity: 0;
+            animation: riseIn 1s ease 0.7s forwards;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 1.2rem;
+            align-items: center;
+            flex-wrap: wrap;
+            opacity: 0;
+            animation: riseIn 1s ease 0.9s forwards;
+        }
+
+        .btn-hero-primary {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.7rem;
+            padding: 1.1rem 2.2rem;
+            background: var(--terracotta);
+            color: var(--white);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            border-radius: 4px;
+            transition: all 0.3s;
+        }
+
+        .btn-hero-primary:hover {
+            background: var(--terra-light);
+            transform: translateY(-3px);
+            box-shadow: 0 20px 40px rgba(192,77,42,0.4);
+        }
+
+        .btn-hero-ghost {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.7rem;
+            padding: 1.1rem 2.2rem;
+            border: 1px solid rgba(255,255,255,0.3);
+            color: rgba(255,255,255,0.85);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 600;
+            border-radius: 4px;
+            transition: all 0.3s;
+        }
+
+        .btn-hero-ghost:hover {
+            border-color: var(--white);
+            color: var(--white);
+            background: rgba(255,255,255,0.08);
+        }
+
+        /* Bottom scroll indicator */
+        .scroll-hint {
+            position: absolute;
+            bottom: 2.5rem;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.5rem;
+            opacity: 0;
+            animation: fadeIn 1s ease 1.5s forwards;
+        }
+
+        .scroll-hint span {
+            font-size: 0.65rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: rgba(255,255,255,0.35);
+        }
+
+        .scroll-arrow {
+            width: 28px;
+            height: 28px;
+            border: 1px solid rgba(255,255,255,0.2);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: rgba(255,255,255,0.4);
+            font-size: 0.65rem;
+            animation: bounce 2s ease infinite;
+        }
+
+        /* Hero stats strip */
+        .hero-stats {
+            position: absolute;
+            right: 3rem;
+            bottom: 5rem;
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+            opacity: 0;
+            animation: riseIn 1s ease 1.1s forwards;
+        }
+
+        .hero-stat-item {
+            text-align: right;
+        }
+
+        .hero-stat-num {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.4rem;
+            font-weight: 900;
+            color: var(--white);
+            line-height: 1;
+        }
+
+        .hero-stat-num em {
+            color: var(--terra-light);
+            font-style: normal;
+        }
+
+        .hero-stat-label {
+            font-size: 0.7rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: rgba(255,255,255,0.4);
+            margin-top: 0.3rem;
+        }
+
+        @keyframes riseIn {
+            from { opacity: 0; transform: translateY(40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(5px); }
+        }
+
+        /* ─── ANIMATED PARTICLE CANVAS ─── */
+        .particle-canvas {
+            position: absolute;
+            inset: 0;
+            z-index: 1;
+            pointer-events: none;
+        }
+
+        /* ─── ANIMATED GRID OVERLAY ─── */
+        @keyframes gridPulse {
+            0%, 100% { opacity: 0.025; }
+            50% { opacity: 0.06; }
+        }
+
+        .grid-overlay {
+            position: absolute;
+            inset: 0;
+            z-index: 1;
+            pointer-events: none;
+            background-image:
+                linear-gradient(rgba(192,77,42,0.12) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(192,77,42,0.12) 1px, transparent 1px);
+            background-size: 60px 60px;
+            animation: gridPulse 4s ease-in-out infinite;
+        }
+
+        /* ─── FLOATING ORBS ANIMATION ─── */
+        @keyframes floatOrb1 {
+            0%, 100% { transform: translate(0, 0) scale(1); }
+            33% { transform: translate(30px, -20px) scale(1.05); }
+            66% { transform: translate(-20px, 15px) scale(0.95); }
+        }
+
+        @keyframes floatOrb2 {
+            0%, 100% { transform: translate(0, 0) scale(1); }
+            40% { transform: translate(-25px, 20px) scale(1.08); }
+            70% { transform: translate(20px, -15px) scale(0.92); }
+        }
+
+        @keyframes floatOrb3 {
+            0%, 100% { transform: translate(0, 0) scale(1); }
+            25% { transform: translate(15px, 25px) scale(1.03); }
+            75% { transform: translate(-30px, -10px) scale(0.97); }
+        }
+
+        @keyframes scanLine {
+            0% { transform: translateY(-100%); opacity: 0; }
+            10% { opacity: 1; }
+            90% { opacity: 1; }
+            100% { transform: translateY(100vh); opacity: 0; }
+        }
+
+        @keyframes shimmer {
+            0% { background-position: -200% center; }
+            100% { background-position: 200% center; }
+        }
+
+        @keyframes pulseGlow {
+            0%, 100% { box-shadow: 0 0 0 0 rgba(192,77,42,0); }
+            50% { box-shadow: 0 0 30px 8px rgba(192,77,42,0.15); }
+        }
+
+        @keyframes borderDraw {
+            from { stroke-dashoffset: 1000; }
+            to { stroke-dashoffset: 0; }
+        }
+
+        @keyframes countUp {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* ─── HERO ANIMATED OVERLAYS ─── */
+        .hero-scan {
+            position: absolute;
+            inset: 0;
+            z-index: 2;
+            pointer-events: none;
+            overflow: hidden;
+        }
+
+        .hero-scan::after {
+            content: '';
+            position: absolute;
+            left: 0; right: 0;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(192,77,42,0.4), transparent);
+            animation: scanLine 8s ease-in-out infinite;
+        }
+
+        /* ─── STATS SECTION ANIMATED BG ─── */
+        .stats-section {
+            position: relative;
+        }
+
+        .stats-animated-bg {
+            position: absolute;
+            inset: 0;
+            overflow: hidden;
+            z-index: 0;
+        }
+
+        .orb {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(80px);
+            pointer-events: none;
+        }
+
+        .orb-1 {
+            width: 400px; height: 400px;
+            background: radial-gradient(circle, rgba(192,77,42,0.18) 0%, transparent 70%);
+            top: -100px; left: -80px;
+            animation: floatOrb1 12s ease-in-out infinite;
+        }
+
+        .orb-2 {
+            width: 350px; height: 350px;
+            background: radial-gradient(circle, rgba(184,136,58,0.12) 0%, transparent 70%);
+            bottom: -80px; right: 10%;
+            animation: floatOrb2 15s ease-in-out infinite;
+        }
+
+        .orb-3 {
+            width: 300px; height: 300px;
+            background: radial-gradient(circle, rgba(192,77,42,0.10) 0%, transparent 70%);
+            top: 50%; left: 50%;
+            animation: floatOrb3 18s ease-in-out infinite;
+        }
+
+        /* ─── ABOUT SECTION ANIMATED ─── */
+        .about-animated-bg {
+            position: absolute;
+            inset: 0;
+            overflow: hidden;
+            z-index: 0;
+        }
+
+        .about-animated-bg .orb-1 {
+            width: 600px; height: 600px;
+            background: radial-gradient(circle, rgba(192,77,42,0.12) 0%, transparent 65%);
+            bottom: -200px; right: -100px;
+            animation: floatOrb2 20s ease-in-out infinite;
+        }
+
+        .about-animated-bg .orb-2 {
+            width: 400px; height: 400px;
+            background: radial-gradient(circle, rgba(184,136,58,0.08) 0%, transparent 70%);
+            top: -100px; left: 20%;
+            animation: floatOrb1 16s ease-in-out infinite;
+        }
+
+        /* ─── SERVICES: Premium icon redesign ─── */
+        .svc-icon-wrap {
+            margin-bottom: 2rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .svc-icon-roman {
+            font-family: 'Playfair Display', serif;
+            font-size: 0.65rem;
+            font-weight: 700;
+            letter-spacing: 3px;
+            color: var(--terracotta);
+            text-transform: uppercase;
+            margin-bottom: 1.1rem;
+            display: block;
+        }
+
+        .svc-icon-line {
+            width: 32px;
+            height: 1px;
+            background: linear-gradient(90deg, var(--terracotta), transparent);
+        }
+
+        /* Remove old icon styles, add new minimal marker */
+        .svc-icon { display: none; }
+
+        /* Animated top-border on services cards */
+        .svc-card {
+            border-top: 1px solid rgba(255,255,255,0.06);
+            transition: all 0.5s ease;
+        }
+
+        .svc-card::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 100%;
+            height: 1px;
+            background: var(--terracotta);
+            transition: right 0.6s ease;
+            z-index: 2;
+        }
+
+        .svc-card:hover::before { right: 0; }
+
+        /* Services animated background */
+        .services-animated-bg {
+            position: absolute;
+            inset: 0;
+            overflow: hidden;
+            z-index: 0;
+        }
+
+        .services-animated-bg .orb-1 {
+            width: 500px; height: 500px;
+            background: radial-gradient(circle, rgba(192,77,42,0.10) 0%, transparent 70%);
+            top: -150px; right: -100px;
+            animation: floatOrb1 18s ease-in-out infinite;
+        }
+
+        .services-animated-bg .orb-2 {
+            width: 400px; height: 400px;
+            background: radial-gradient(circle, rgba(184,136,58,0.07) 0%, transparent 70%);
+            bottom: -100px; left: 5%;
+            animation: floatOrb3 22s ease-in-out infinite;
+        }
+
+        /* ─── PROJECTS SECTION animated ─── */
+        .projects-section {
+            position: relative;
+        }
+
+        .projects-bg {
+            position: absolute;
+            inset: 0;
+            background-image: url('https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=1920&q=70');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            filter: brightness(0.08) saturate(0.3);
+            z-index: 0;
+        }
+
+        .projects-section .section-inner { position: relative; z-index: 2; }
+        .projects-section .projects-list { position: relative; z-index: 2; }
+        .projects-section .s-header { position: relative; z-index: 2; }
+
+        /* ─── TESTIMONIALS animated ─── */
+        .testi-animated-bg {
+            position: absolute;
+            inset: 0;
+            overflow: hidden;
+            z-index: 0;
+        }
+
+        .testi-animated-bg .orb-1 {
+            width: 500px; height: 500px;
+            background: radial-gradient(circle, rgba(192,77,42,0.08) 0%, transparent 65%);
+            top: -100px; left: -100px;
+            animation: floatOrb2 14s ease-in-out infinite;
+        }
+
+        /* ─── BOOKING SECTION REDESIGN ─── */
+        .booking-section {
+            background: var(--dark);
+            position: relative;
+        }
+
+        .booking-bg {
+            background-image: url('https://images.unsplash.com/photo-1497366216548-37526070297c?w=1920&q=80');
+        }
+
+        .booking-bg-overlay {
+            background: linear-gradient(145deg, rgba(14,12,10,0.96) 0%, rgba(14,12,10,0.88) 100%);
+        }
+
+        .booking-animated-bg {
+            position: absolute;
+            inset: 0;
+            overflow: hidden;
+            z-index: 1;
+        }
+
+        .booking-animated-bg .orb-1 {
+            width: 600px; height: 600px;
+            background: radial-gradient(circle, rgba(192,77,42,0.12) 0%, transparent 65%);
+            top: -200px; right: -150px;
+            animation: floatOrb1 16s ease-in-out infinite;
+        }
+
+        .booking-animated-bg .orb-2 {
+            width: 400px; height: 400px;
+            background: radial-gradient(circle, rgba(184,136,58,0.08) 0%, transparent 70%);
+            bottom: -100px; left: 5%;
+            animation: floatOrb3 20s ease-in-out infinite;
+        }
+
+        .booking-section .section-inner { position: relative; z-index: 2; }
+        .booking-section .s-label .text { color: rgba(255,255,255,0.4); }
+        .booking-section .s-title { color: var(--white); }
+
+        .booking-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 3rem;
+            align-items: start;
+        }
+
+        /* LEFT INFO CARD */
+        .booking-info-card {
+            background: rgba(255,255,255,0.04);
+            border: 1px solid rgba(255,255,255,0.08);
+            padding: 0;
+            overflow: hidden;
+            position: sticky;
+            top: 8rem;
+        }
+
+        .booking-info-card-header {
+            padding: 2rem 2.2rem 1.5rem;
+            border-bottom: 1px solid rgba(255,255,255,0.06);
+            position: relative;
+        }
+
+        .booking-info-card-header::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0;
+            height: 2px;
+            background: linear-gradient(90deg, var(--terracotta), var(--gold), transparent);
+        }
+
+        .booking-info-card-header h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.3rem;
+            font-weight: 800;
+            color: var(--white);
+            line-height: 1.3;
+        }
+
+        .booking-info-rows {
+            padding: 0 2.2rem;
+        }
+
+        .binfo-row {
+            padding: 1.3rem 0;
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+            display: flex;
+            flex-direction: column;
+            gap: 0.4rem;
+        }
+
+        .binfo-row:last-child { border-bottom: none; }
+
+        .binfo-key {
+            font-size: 0.65rem;
+            font-weight: 700;
+            letter-spacing: 2.5px;
+            text-transform: uppercase;
+            color: var(--terracotta);
+        }
+
+        .binfo-val {
+            font-size: 0.9rem;
+            color: rgba(255,255,255,0.6);
+            line-height: 1.6;
+        }
+
+        .binfo-val a {
+            color: rgba(255,255,255,0.75);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .binfo-val a:hover { color: var(--terra-light); }
+
+        .binfo-micro {
+            padding: 1.2rem 2.2rem;
+            background: rgba(192,77,42,0.06);
+            border-top: 1px solid rgba(192,77,42,0.15);
+            font-size: 0.8rem;
+            color: rgba(255,255,255,0.35);
+            font-style: italic;
+            line-height: 1.5;
+        }
+
+        /* RIGHT FORM CARD */
+        .booking-form-card {
+            background: rgba(255,255,255,0.03);
+            border: 1px solid rgba(255,255,255,0.08);
+            padding: 2.8rem 2.5rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .booking-form-card::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0;
+            height: 2px;
+            background: linear-gradient(90deg, var(--terracotta), var(--gold), transparent);
+        }
+
+        .form-card-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--white);
+            margin-bottom: 0.4rem;
+        }
+
+        .form-card-sub {
+            font-size: 0.88rem;
+            color: rgba(255,255,255,0.38);
+            margin-bottom: 2.2rem;
+            line-height: 1.5;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+
+        .form-group {
+            margin-bottom: 1.1rem;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 0.68rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: rgba(255,255,255,0.4);
+            margin-bottom: 0.6rem;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            background: rgba(255,255,255,0.04);
+            border: 1px solid rgba(255,255,255,0.08);
+            border-bottom-color: rgba(255,255,255,0.15);
+            color: var(--white);
+            padding: 0.85rem 1rem;
+            font-family: 'Outfit', sans-serif;
+            font-size: 0.9rem;
+            border-radius: 0;
+            transition: all 0.3s;
+            -webkit-appearance: none;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--terracotta);
+            background: rgba(192,77,42,0.04);
+        }
+
+        .form-group textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        .form-group input::placeholder,
+        .form-group textarea::placeholder {
+            color: rgba(255,255,255,0.18);
+        }
+
+        .form-group select option { background: #1a1a1a; }
+
+        .btn-submit {
+            width: 100%;
+            background: var(--terracotta);
+            color: var(--white);
+            border: none;
+            padding: 1.1rem 1.5rem;
+            font-family: 'Outfit', sans-serif;
+            font-size: 0.85rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: all 0.35s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.8rem;
+            margin-top: 0.8rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-submit::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.1), transparent);
+            background-size: 200% 100%;
+            animation: shimmer 3s ease-in-out infinite;
+        }
+
+        .btn-submit:hover {
+            background: var(--terra-light);
+            transform: translateY(-2px);
+            box-shadow: 0 15px 40px rgba(192,77,42,0.35);
+        }
+
+        /* ─── APPROACH animated ─── */
+        .approach-animated-bg {
+            position: absolute;
+            inset: 0;
+            overflow: hidden;
+            z-index: 0;
+        }
+
+        .approach-animated-bg .orb-1 {
+            width: 500px; height: 500px;
+            background: radial-gradient(circle, rgba(192,77,42,0.06) 0%, transparent 70%);
+            bottom: -150px; right: -100px;
+            animation: floatOrb1 18s ease-in-out infinite;
+        }
+
+        /* ─── Harmonise old .visible system with new data-animate system ─── */
+        /* When data-animate is present, the is-visible class handles the reveal */
+        [data-animate].stat-card,
+        [data-animate].svc-card,
+        [data-animate].step-item,
+        [data-animate].proj-item,
+        [data-animate].testi-card {
+            opacity: 0;
+        }
+        [data-animate].stat-card.is-visible,
+        [data-animate].svc-card.is-visible,
+        [data-animate].step-item.is-visible,
+        [data-animate].proj-item.is-visible,
+        [data-animate].testi-card.is-visible {
+            opacity: 1;
+            transform: none;
+        }
+
+        /* ─── SECTION COMMON ─── */
+        .section-wrap {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .section-bg {
+            position: absolute;
+            inset: 0;
+            background-size: cover;
+            background-position: center;
+            filter: saturate(0.5) brightness(0.25);
+            transform: scale(1.05);
+            transition: transform 0.8s ease;
+        }
+
+        .section-wrap:hover .section-bg {
+            transform: scale(1.0);
+        }
+
+        .section-bg-overlay {
+            position: absolute;
+            inset: 0;
+        }
+
+        .section-inner {
+            position: relative;
+            z-index: 2;
+            max-width: 1440px;
+            margin: 0 auto;
+            padding: 7rem 3rem;
+        }
+
+        /* Section header */
+        .s-header {
+            margin-bottom: 4rem;
+        }
+
+        .s-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.8rem;
+            margin-bottom: 1.2rem;
+        }
+
+        .s-label .num {
+            font-size: 0.65rem;
+            font-weight: 700;
+            color: var(--terracotta);
+            letter-spacing: 1px;
+        }
+
+        .s-label .bar {
+            width: 30px;
+            height: 1px;
+            background: var(--terracotta);
+        }
+
+        .s-label .text {
+            font-size: 0.7rem;
+            font-weight: 600;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+        }
+
+        .s-title {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2.2rem, 4vw, 3.6rem);
+            font-weight: 800;
+            line-height: 1.1;
+            margin-bottom: 1.2rem;
+        }
+
+        .s-desc {
+            font-size: 1.05rem;
+            line-height: 1.8;
+            max-width: 600px;
+        }
+
+        /* ─── IMPACT / STATS ─── */
+        .stats-section {
+            background: var(--dark);
+        }
+
+        .stats-section .s-label .text,
+        .stats-section .s-title,
+        .stats-section .s-desc { color: var(--white); }
+        .stats-section .s-desc { color: rgba(255,255,255,0.5); }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(6, 1fr);
+            gap: 0;
+            border: 1px solid rgba(255,255,255,0.08);
+        }
+
+        .stat-card {
+            padding: 2.5rem 2rem;
+            border-right: 1px solid rgba(255,255,255,0.08);
+            border-bottom: 1px solid rgba(255,255,255,0.08);
+            position: relative;
+            overflow: hidden;
+            transition: all 0.4s ease;
+            opacity: 0;
+            transform: translateY(20px);
+        }
+
+        .stat-card:last-child { border-right: none; }
+
+        .stat-card::before {
+            content: '';
+            position: absolute;
+            bottom: 0; left: 0; right: 0;
+            height: 2px;
+            background: var(--terracotta);
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.4s ease;
+        }
+
+        .stat-card:hover::before { transform: scaleX(1); }
+
+        .stat-card:hover {
+            background: rgba(192,77,42,0.08);
+        }
+
+        .stat-card.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .stat-num {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            font-weight: 900;
+            color: var(--white);
+            line-height: 1;
+            margin-bottom: 0.7rem;
+        }
+
+        .stat-num .accent { color: var(--terracotta); }
+
+        .stat-lbl {
+            font-size: 0.8rem;
+            font-weight: 500;
+            letter-spacing: 1px;
+            color: rgba(255,255,255,0.45);
+            text-transform: uppercase;
+        }
+
+        /* ─── APPROACH ─── */
+        .approach-section {
+            background: var(--parchment);
+        }
+
+        .approach-bg {
+            background-image: url('https://images.unsplash.com/photo-1531498860502-7c67cf519d9e?w=1920&q=80');
+        }
+
+        .approach-bg-overlay {
+            background: linear-gradient(120deg, rgba(237,233,226,0.97) 0%, rgba(237,233,226,0.88) 60%, rgba(237,233,226,0.75) 100%);
+        }
+
+        .approach-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 3rem;
+        }
+
+        .approach-header {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: end;
+        }
+
+        .approach-steps {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 0;
+            border: 1px solid var(--ink-10);
+        }
+
+        .step-item {
+            padding: 2rem 1.6rem;
+            border-right: 1px solid var(--ink-10);
+            position: relative;
+            overflow: hidden;
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.5s ease;
+            background: rgba(255,255,255,0.6);
+            cursor: default;
+        }
+
+        .step-item:last-child { border-right: none; }
+
+        .step-item::after {
+            content: '';
+            position: absolute;
+            bottom: 0; left: 0; right: 0;
+            height: 2px;
+            background: var(--terracotta);
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.35s ease;
+        }
+
+        .step-item:hover::after { transform: scaleX(1); }
+        .step-item:hover { background: rgba(255,255,255,0.95); }
+
+        .step-item.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .step-num {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-weight: 900;
+            color: var(--terracotta);
+            opacity: 0.2;
+            line-height: 1;
+            margin-bottom: 1.2rem;
+        }
+
+        .step-body h3 {
+            font-size: 0.95rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            color: var(--ink);
+            letter-spacing: 0.2px;
+        }
+
+        .step-body p {
+            font-size: 0.82rem;
+            color: var(--ink-60);
+            line-height: 1.7;
+        }
+
+        /* ─── SERVICES ─── */
+        .services-section {
+            background: var(--dark);
+        }
+
+        .services-bg {
+            background-image: url('https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=1920&q=80');
+        }
+
+        .services-bg-overlay {
+            background: linear-gradient(180deg, rgba(14,12,10,0.94) 0%, rgba(14,12,10,0.88) 100%);
+        }
+
+        .services-section .s-label .text,
+        .services-section .s-title { color: var(--white); }
+        .services-section .s-desc { color: rgba(255,255,255,0.5); }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5px;
+            background: rgba(255,255,255,0.06);
+            border: 1.5px solid rgba(255,255,255,0.06);
+        }
+
+        .svc-card {
+            background: rgba(14,12,10,0.8);
+            padding: 2.8rem 2.2rem;
+            position: relative;
+            overflow: hidden;
+            transition: all 0.5s ease;
+            opacity: 0;
+            transform: translateY(30px);
+            cursor: default;
+        }
+
+        .svc-card.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .svc-card::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(192,77,42,0.1) 0%, transparent 60%);
+            opacity: 0;
+            transition: opacity 0.4s;
+        }
+
+        .svc-card:hover::after { opacity: 1; }
+        .svc-card:hover { background: rgba(20,18,16,0.95); }
+
+        .svc-num {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            font-weight: 900;
+            color: rgba(255,255,255,0.04);
+            line-height: 1;
+            position: absolute;
+            top: 1.5rem; right: 1.5rem;
+        }
+
+        .svc-icon {
+            width: 44px;
+            height: 44px;
+            border: 1px solid rgba(192,77,42,0.4);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--terracotta);
+            font-size: 1rem;
+            margin-bottom: 1.5rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .svc-card h3 {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--white);
+            margin-bottom: 0.8rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .svc-card p {
+            font-size: 0.9rem;
+            color: rgba(255,255,255,0.45);
+            line-height: 1.75;
+            margin-bottom: 1.5rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .svc-deliverable {
+            font-size: 0.8rem;
+            color: rgba(255,255,255,0.3);
+            border-top: 1px solid rgba(255,255,255,0.06);
+            padding-top: 1.2rem;
+            line-height: 1.65;
+            position: relative;
+            z-index: 1;
+        }
+
+        .svc-deliverable strong {
+            color: var(--terracotta);
+            font-weight: 600;
+        }
+
+        /* ─── PROJECTS ─── */
+        .projects-section {
+            background: var(--cream);
+        }
+
+        .projects-section .s-title { color: var(--white); }
+        .projects-section .s-desc { color: rgba(255,255,255,0.55); }
+        .projects-section .s-label .text { color: rgba(255,255,255,0.5); }
+
+        .projects-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1px;
+            background: var(--ink-10);
+            border: 1px solid var(--ink-10);
+        }
+
+        .proj-item {
+            display: grid;
+            grid-template-columns: 380px 1fr;
+            background: var(--cream);
+            min-height: 320px;
+            overflow: hidden;
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.6s ease;
+        }
+
+        .proj-item.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .proj-item:nth-child(even) { grid-template-columns: 1fr 380px; }
+        .proj-item:nth-child(even) .proj-img { order: 2; }
+
+        .proj-img {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .proj-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.8s ease;
+            filter: saturate(0.8);
+        }
+
+        .proj-item:hover .proj-img img {
+            transform: scale(1.08);
+            filter: saturate(1);
+        }
+
+        .proj-img-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(14,12,10,0.4) 0%, rgba(14,12,10,0.15) 100%);
+        }
+
+        .proj-badge {
+            position: absolute;
+            top: 1.5rem; left: 1.5rem;
+            background: var(--terracotta);
+            color: var(--white);
+            font-size: 0.7rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            padding: 0.4rem 0.9rem;
+            border-radius: 2px;
+        }
+
+        .proj-content {
+            padding: 3.5rem 3rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .proj-meta {
+            font-size: 0.7rem;
+            font-weight: 600;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--terracotta);
+            margin-bottom: 1rem;
+        }
+
+        .proj-content h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: var(--ink);
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+
+        .proj-desc {
+            font-size: 0.95rem;
+            color: var(--ink-60);
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+        }
+
+        .proj-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .proj-tag {
+            font-size: 0.72rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            padding: 0.35rem 0.9rem;
+            background: var(--parchment);
+            color: var(--ink-60);
+            border-radius: 2px;
+            border: 1px solid var(--ink-10);
+        }
+
+        .proj-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: var(--terracotta);
+            text-decoration: none;
+            cursor: pointer;
+            background: none;
+            border: none;
+            letter-spacing: 0.5px;
+            transition: gap 0.3s;
+        }
+
+        .proj-link:hover { gap: 1rem; }
+
+        /* ─── TESTIMONIALS ─── */
+        .testimonials-section {
+            background: var(--parchment);
+        }
+
+        .testi-bg {
+            background-image: url('https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=1920&q=80');
+        }
+
+        .testi-bg-overlay {
+            background: linear-gradient(170deg, rgba(237,233,226,0.96) 0%, rgba(237,233,226,0.90) 100%);
+        }
+
+        .testimonials-section .s-title { color: var(--ink); }
+        .testimonials-section .s-desc { color: var(--ink-60); }
+
+        .testi-shell {
+            position: relative;
+        }
+
+        .testi-track {
+            display: flex;
+            overflow: hidden;
+            gap: 1.5rem;
+        }
+
+        .testi-card {
+            min-width: calc((100% - 1.5rem) / 2);
+            background: var(--white);
+            border: 1px solid var(--ink-10);
+            padding: 2.5rem 2.2rem;
+            position: relative;
+            transition: all 0.4s ease;
+            opacity: 0;
+            transform: translateY(20px);
+        }
+
+        .testi-card.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .testi-card::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0;
+            height: 3px;
+            background: var(--terracotta);
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.4s ease;
+        }
+
+        .testi-card:hover::before { transform: scaleX(1); }
+        .testi-card:hover {
+            box-shadow: 0 20px 50px rgba(0,0,0,0.08);
+            transform: translateY(-6px);
+        }
+
+        .testi-mark {
+            font-family: 'Playfair Display', serif;
+            font-size: 4rem;
+            color: var(--terracotta);
+            opacity: 0.2;
+            line-height: 0.8;
+            margin-bottom: 1.2rem;
+        }
+
+        .testi-text {
+            font-size: 0.97rem;
+            color: var(--ink-60);
+            line-height: 1.85;
+            margin-bottom: 1.8rem;
+            font-style: italic;
+        }
+
+        .testi-meta {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            border-top: 1px solid var(--ink-10);
+            padding-top: 1.2rem;
+        }
+
+        .testi-avatar {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            background: var(--parchment);
+            border: 2px solid var(--ink-10);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--ink-30);
+            font-size: 1rem;
+            flex-shrink: 0;
+        }
+
+        .testi-name {
+            font-weight: 700;
+            font-size: 0.9rem;
+            color: var(--ink);
+        }
+
+        .testi-role {
+            font-size: 0.8rem;
+            color: var(--ink-60);
+            margin-top: 0.15rem;
+        }
+
+        .testi-nav {
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+
+        .t-btn {
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            border: 1.5px solid var(--ink-30);
+            background: transparent;
+            color: var(--ink);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            font-size: 0.85rem;
+            transition: all 0.3s;
+        }
+
+        .t-btn:hover {
+            border-color: var(--terracotta);
+            color: var(--terracotta);
+        }
+
+        .t-dots {
+            display: flex;
+            gap: 0.4rem;
+            align-items: center;
+        }
+
+        .t-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--ink-30);
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .t-dot.active {
+            background: var(--terracotta);
+            width: 24px;
+            border-radius: 4px;
+        }
+
+        /* ─── ABOUT ─── */
+        .about-section {
+            background: var(--dark);
+        }
+
+        .about-bg {
+            background-image: url('https://images.unsplash.com/photo-1521791055366-0d553872952f?w=1920&q=80');
+        }
+
+        .about-bg-overlay {
+            background: linear-gradient(125deg, rgba(14,12,10,0.92) 0%, rgba(14,12,10,0.75) 100%);
+        }
+
+        .about-section .s-label .text,
+        .about-section .s-title { color: var(--white); }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 6rem;
+            align-items: start;
+        }
+
+        .about-body p {
+            font-size: 1.05rem;
+            line-height: 1.9;
+            color: rgba(255,255,255,0.6);
+            margin-bottom: 1.3rem;
+        }
+
+        .about-body p:first-child {
+            font-size: 1.25rem;
+            color: rgba(255,255,255,0.85);
+            font-style: italic;
+        }
+
+        .cred-block {
+            border: 1px solid rgba(255,255,255,0.08);
+            padding: 2rem;
+            margin-bottom: 1.5rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cred-block::before {
+            content: '';
+            position: absolute;
+            left: 0; top: 0; bottom: 0;
+            width: 2px;
+            background: var(--terracotta);
+        }
+
+        .cred-block h4 {
+            font-size: 0.7rem;
+            font-weight: 600;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--terra-light);
+            margin-bottom: 1.2rem;
+        }
+
+        .cred-list {
+            list-style: none;
+        }
+
+        .cred-list li {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.8rem;
+            padding: 0.65rem 0;
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+            font-size: 0.9rem;
+            color: rgba(255,255,255,0.55);
+            line-height: 1.5;
+        }
+
+        .cred-list li:last-child { border-bottom: none; }
+
+        .cred-list li::before {
+            content: '';
+            width: 4px;
+            height: 4px;
+            border-radius: 50%;
+            background: var(--terracotta);
+            flex-shrink: 0;
+            margin-top: 0.5rem;
+        }
+
+        /* ─── FOOTER ─── */
+        footer {
+            background: var(--ink);
+            padding: 3rem;
+        }
+
+        .footer-inner {
+            max-width: 1440px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 2rem;
+        }
+
+        .footer-brand {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--white);
+        }
+
+        .footer-copy {
+            font-size: 0.8rem;
+            color: rgba(255,255,255,0.3);
+            margin-top: 0.3rem;
+        }
+
+        .footer-socials {
+            display: flex;
+            gap: 0.8rem;
+        }
+
+        .footer-socials a {
+            width: 40px;
+            height: 40px;
+            border: 1px solid rgba(255,255,255,0.12);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: rgba(255,255,255,0.4);
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: all 0.3s;
+        }
+
+        .footer-socials a:hover {
+            border-color: var(--terracotta);
+            color: var(--terra-light);
+        }
+
+        /* ─── MODAL ─── */
+        .modal-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(0,0,0,0.75);
+            backdrop-filter: blur(6px);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            z-index: 2000;
+            padding: 2rem;
+        }
+
+        .modal-overlay.open { display: flex; }
+
+        .modal {
+            background: var(--dark);
+            border: 1px solid rgba(255,255,255,0.08);
+            width: min(900px, 100%);
+            max-height: 88vh;
+            overflow: auto;
+        }
+
+        .modal-hdr {
+            padding: 2rem 2.5rem 1.5rem;
+            border-bottom: 1px solid rgba(255,255,255,0.06);
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 1rem;
+        }
+
+        .modal-hdr h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.7rem;
+            font-weight: 800;
+            color: var(--white);
+        }
+
+        .modal-sub {
+            font-size: 0.75rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--terra-light);
+            margin-top: 0.4rem;
+        }
+
+        .modal-close {
+            width: 38px;
+            height: 38px;
+            border: 1px solid rgba(255,255,255,0.15);
+            background: transparent;
+            border-radius: 50%;
+            color: rgba(255,255,255,0.5);
+            font-size: 0.9rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s;
+            flex-shrink: 0;
+        }
+
+        .modal-close:hover { border-color: var(--terracotta); color: var(--terracotta); }
+
+        .modal-body { padding: 2rem 2.5rem 2.5rem; }
+
+        .case-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1px;
+            background: rgba(255,255,255,0.06);
+            margin-bottom: 1px;
+        }
+
+        .case-block {
+            background: rgba(255,255,255,0.03);
+            padding: 1.5rem;
+        }
+
+        .case-block.full { grid-column: 1 / -1; }
+
+        .case-label {
+            font-size: 0.65rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--terracotta);
+            font-weight: 700;
+            margin-bottom: 0.8rem;
+        }
+
+        .case-text {
+            font-size: 0.92rem;
+            color: rgba(255,255,255,0.55);
+            line-height: 1.8;
+        }
+
+        .case-kpis {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1px;
+            background: rgba(255,255,255,0.06);
+            margin-top: 1px;
+        }
+
+        .kpi {
+            background: rgba(192,77,42,0.08);
+            padding: 1.4rem;
+            text-align: center;
+        }
+
+        .kpi strong {
+            display: block;
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            font-weight: 900;
+            color: var(--white);
+            margin-bottom: 0.3rem;
+        }
+
+        .kpi span {
+            font-size: 0.78rem;
+            color: rgba(255,255,255,0.4);
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        /* ─── RESPONSIVE ─── */
+        @media (max-width: 1100px) {
+            .stats-grid { grid-template-columns: repeat(3, 1fr); }
+            .services-grid { grid-template-columns: 1fr 1fr; }
+        }
+
+        @media (max-width: 900px) {
+            nav { padding: 0 1.5rem; }
+            .nav-links { display: none; }
+
+            .section-inner { padding: 5rem 1.5rem; }
+
+            .hero-content { padding: 8rem 1.5rem 4rem; }
+            .hero-stats { display: none; }
+            .hero-line { display: none; }
+
+            .approach-grid,
+            .about-grid,
+            .booking-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+
+            .approach-header { grid-template-columns: 1fr; gap: 1.5rem; }
+            .approach-steps { grid-template-columns: 1fr 1fr; }
+            .step-item { border-right: none; border-bottom: 1px solid var(--ink-10); }
+            .booking-info-card { position: static; }
+            .booking-form-card { padding: 2rem 1.5rem; }
+
+            .services-grid { grid-template-columns: 1fr; }
+            .stats-grid { grid-template-columns: repeat(2, 1fr); }
+
+            .proj-item,
+            .proj-item:nth-child(even) { grid-template-columns: 1fr; min-height: auto; }
+            .proj-img { height: 220px; }
+            .proj-item:nth-child(even) .proj-img { order: 1; }
+            .proj-content { padding: 2rem 1.5rem; }
+
+            .testi-card { min-width: 100%; }
+            .footer-inner { flex-direction: column; text-align: center; }
+
+            .case-grid { grid-template-columns: 1fr; }
+            .case-kpis { grid-template-columns: 1fr; }
+            .form-row { grid-template-columns: 1fr; }
+            .booking-grid { gap: 2rem; }
+            .contact-form { padding: 2rem 1.5rem; }
+
+            .hero h1 { font-size: 2.8rem; }
+        }
+    </style>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════ NAV ═══════════════════════════════════ -->
+<nav id="mainNav">
+    <div class="nav-inner">
+        <div class="brand">
+            <a href="#top" class="brand-name">Owere Hannington Patrick</a>
+            <div class="brand-title">Strategic Communication Expert</div>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#impact">Impact</a></li>
+            <li><a href="#approach">Approach</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#projects">Work</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+        </ul>
+        <div class="nav-right">
+            <a href="#booking" class="nav-cta">
+                <i class="fa-regular fa-calendar"></i> Book a Call
+            </a>
+        </div>
+    </div>
+</nav>
+
+<!-- ═══════════════════════════════════ HERO ═══════════════════════════════════ -->
+<section class="hero" id="top">
+    <div class="hero-bg" id="heroBg"></div>
+    <div class="hero-grain"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-scan"></div>
+    <div class="hero-line"></div>
+
+    <div class="hero-content">
+        <div class="hero-eyebrow">
+            <div class="bar"></div>
+            <span>Strategic Communication Expert · Kampala, Uganda</span>
+        </div>
+
+        <h1>Clarity that<br><em>moves</em> people<br>to act.</h1>
+
+        <p class="hero-desc">
+            Strategy, messaging, and delivery support for organizations and leaders who need clarity, alignment, and measurable outcomes.
+        </p>
+
+        <div class="hero-actions">
+            <a href="#booking" class="btn-hero-primary">
+                Schedule Consultation <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a href="#projects" class="btn-hero-ghost">
+                View Portfolio <i class="fa-solid fa-arrow-right"></i>
+            </a>
+        </div>
+
+        <div class="hero-socials">
+            <a href="https://www.linkedin.com/in/owere-hannington" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://x.com/HANNINGTONOWERE" target="_blank" rel="noopener" aria-label="X / Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="https://www.youtube.com/@owerehanningtonpatrick2625" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="https://wa.me/256751316295" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+    </div>
+
+    <div class="hero-stats">
+        <div class="hero-stat-item">
+            <div class="hero-stat-num">7<em>+</em></div>
+            <div class="hero-stat-label">Years Experience</div>
+        </div>
+        <div class="hero-stat-item">
+            <div class="hero-stat-num">2</div>
+            <div class="hero-stat-label">Continents</div>
+        </div>
+        <div class="hero-stat-item">
+            <div class="hero-stat-num">10<em>+</em></div>
+            <div class="hero-stat-label">MDAs Supported</div>
+        </div>
+    </div>
+
+    <div class="scroll-hint">
+        <span>Scroll</span>
+        <div class="scroll-arrow"><i class="fa-solid fa-chevron-down"></i></div>
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════ ABOUT ═══════════════════════════════════ -->
+<section class="section-wrap about-section" id="about">
+    <div class="section-bg about-bg"></div>
+    <div class="section-bg-overlay about-bg-overlay"></div>
+    <div class="about-animated-bg">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+    </div>
+    <div class="section-inner">
+        <div class="s-header" data-animate="fade-up" data-duration="normal" data-delay="0">
+            <div class="s-label">
+                <span class="num">01</span>
+                <div class="bar"></div>
+                <span class="text" style="color:rgba(255,255,255,0.4)">About</span>
+            </div>
+            <h2 class="s-title">Owere Hannington Patrick</h2>
+        </div>
+
+        <div class="about-grid">
+            <div class="about-body" data-animate="fade-left" data-duration="slow" data-delay="150">
+                <p>I help leaders and institutions communicate with clarity, consistency, and control.</p>
+                <p>My work sits at the intersection of strategic communications, message design, and delivery. I build communication systems teams can use in real time, not documents that sit on a shelf.</p>
+                <p>I have worked across corporate, development, public affairs, and advocacy environments, designing communication plans and stakeholder frameworks where message accuracy and timing matter.</p>
+                <p>Everything I build is practical, measurable, and aligned to organisational priorities.</p>
+            </div>
+
+            <div data-animate="fade-right" data-duration="slow" data-delay="300">
+                <div class="cred-block">
+                    <h4>Technical Skills</h4>
+                    <ul class="cred-list">
+                        <li>Strategic communications planning and message architecture</li>
+                        <li>Executive messaging, speeches, and spokesperson support</li>
+                        <li>Reputation management and crisis communication workflows</li>
+                        <li>Stakeholder mapping and engagement planning</li>
+                        <li>Campaign planning, content systems, and performance tracking</li>
+                        <li>Digital strategy, analytics, and multimedia production</li>
+                    </ul>
+                </div>
+                <div class="cred-block">
+                    <h4>Areas of Work</h4>
+                    <ul class="cred-list">
+                        <li>Corporate and development communication</li>
+                        <li>Public affairs and media relations</li>
+                        <li>Advocacy communication and public engagement</li>
+                        <li>Digital strategy and visual communication</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════ IMPACT ═══════════════════════════════════ -->
+<section class="section-wrap stats-section" id="impact">
+    <div class="stats-animated-bg">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+    <div class="grid-overlay"></div>
+    <div class="section-inner">
+        <div class="s-header" data-animate="fade-up" data-duration="normal" data-delay="0">
+            <div class="s-label">
+                <span class="num">02</span>
+                <div class="bar"></div>
+                <span class="text" style="color:rgba(255,255,255,0.45)">Impact</span>
+            </div>
+            <h2 class="s-title" style="color:var(--white)">Numbers that matter.</h2>
+            <p class="s-desc" style="color:rgba(255,255,255,0.4)">Verified outcomes from real engagements across sectors and geographies.</p>
+        </div>
+
+        <div class="stats-grid">
+            <div class="stat-card" data-animate="zoom-in" data-duration="normal">
+                <div class="stat-num"><span class="counter" data-target="68" data-suffix="%+">0</span></div>
+                <div class="stat-lbl">LinkedIn Audience Growth</div>
+            </div>
+            <div class="stat-card" data-animate="zoom-in" data-duration="normal">
+                <div class="stat-num"><span class="counter" data-target="42" data-suffix="%">0</span></div>
+                <div class="stat-lbl">Average Video Retention Rate</div>
+            </div>
+            <div class="stat-card" data-animate="zoom-in" data-duration="normal">
+                <div class="stat-num"><span class="counter" data-target="22" data-suffix="+">0</span></div>
+                <div class="stat-lbl">Earned Media Features Secured</div>
+            </div>
+            <div class="stat-card" data-animate="zoom-in" data-duration="normal">
+                <div class="stat-num"><span class="counter" data-target="112" data-suffix="%">0</span></div>
+                <div class="stat-lbl">Campaign Stakeholder Response Lift</div>
+            </div>
+            <div class="stat-card" data-animate="zoom-in" data-duration="normal">
+                <div class="stat-num" style="font-size:2.2rem"><span class="counter" data-target="41" data-suffix="" data-decimal="true">0</span><span style="color:var(--terracotta)">/5</span></div>
+                <div class="stat-lbl">Team Message Clarity Score</div>
+            </div>
+            <div class="stat-card" data-animate="zoom-in" data-duration="normal">
+                <div class="stat-num"><span class="counter" data-target="95" data-suffix="%">0</span></div>
+                <div class="stat-lbl">On-Time Project Delivery Rate</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════ APPROACH ═══════════════════════════════════ -->
+<section class="section-wrap approach-section" id="approach">
+    <div class="section-bg approach-bg"></div>
+    <div class="section-bg-overlay approach-bg-overlay"></div>
+    <div class="approach-animated-bg">
+        <div class="orb orb-1"></div>
+    </div>
+    <div class="section-inner">
+        <div class="approach-grid">
+            <div class="approach-header" data-animate="fade-up" data-duration="normal" data-delay="0">
+                <div class="s-header" style="margin-bottom:0">
+                    <div class="s-label">
+                        <span class="num">03</span>
+                        <div class="bar"></div>
+                        <span class="text">Approach</span>
+                    </div>
+                    <h2 class="s-title">How I work.</h2>
+                </div>
+                <p class="s-desc" style="color:var(--ink-60); margin-bottom:0">Every engagement follows a consistent discipline — from initial insight through to measured results. No skipped steps, no vague deliverables.</p>
+            </div>
+
+            <div class="approach-steps">
+                <div class="step-item" data-animate="flip-up" data-duration="normal">
+                    <div class="step-num">01</div>
+                    <div class="step-body">
+                        <h3>Insight</h3>
+                        <p>Understand the audience, context, and real communication gap before anything is written.</p>
+                    </div>
+                </div>
+                <div class="step-item" data-animate="flip-up" data-duration="normal">
+                    <div class="step-num">02</div>
+                    <div class="step-body">
+                        <h3>Message</h3>
+                        <p>Build clear framing people can understand, repeat, and act on.</p>
+                    </div>
+                </div>
+                <div class="step-item" data-animate="flip-up" data-duration="normal">
+                    <div class="step-num">03</div>
+                    <div class="step-body">
+                        <h3>Alignment</h3>
+                        <p>Get leadership and teams speaking with one consistent voice.</p>
+                    </div>
+                </div>
+                <div class="step-item" data-animate="flip-up" data-duration="normal">
+                    <div class="step-num">04</div>
+                    <div class="step-body">
+                        <h3>Delivery</h3>
+                        <p>Deploy practical tools, content, and channel execution teams can actually use.</p>
+                    </div>
+                </div>
+                <div class="step-item" data-animate="flip-up" data-duration="normal">
+                    <div class="step-num">05</div>
+                    <div class="step-body">
+                        <h3>Results</h3>
+                        <p>Track defined metrics and report on what communication achieved.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════ SERVICES ═══════════════════════════════════ -->
+<section class="section-wrap services-section" id="services">
+    <div class="section-bg services-bg"></div>
+    <div class="section-bg-overlay services-bg-overlay"></div>
+    <div class="services-animated-bg">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+    </div>
+    <div class="section-inner">
+        <div class="s-header" data-animate="fade-up" data-duration="normal" data-delay="0">
+            <div class="s-label">
+                <span class="num">04</span>
+                <div class="bar"></div>
+                <span class="text" style="color:rgba(255,255,255,0.4)">Services</span>
+            </div>
+            <h2 class="s-title">Strategic Communication Services</h2>
+            <p class="s-desc">Focused engagements built around outcomes — not deliverables for their own sake.</p>
+        </div>
+
+        <div class="services-grid">
+            <div class="svc-card" data-animate="fade-up" data-duration="slow">
+                <div class="svc-num">01</div>
+                <div class="svc-icon-wrap">
+                    <span class="svc-icon-roman">I</span>
+                    <div class="svc-icon-line"></div>
+                </div>
+                <h3>Strategic Communications Strategy &amp; Planning</h3>
+                <p>I develop integrated communication strategies that align leadership, teams, and stakeholders. You get clear positioning, messaging frameworks, channel plans, and measurement so communication stays consistent across the organisation.</p>
+                <div class="svc-deliverable"><strong>Includes:</strong> strategic communications strategy, communication planning, messaging framework, stakeholder mapping, measurement plan.</div>
+            </div>
+            <div class="svc-card" data-animate="fade-up" data-duration="slow">
+                <div class="svc-num">02</div>
+                <div class="svc-icon-wrap">
+                    <span class="svc-icon-roman">II</span>
+                    <div class="svc-icon-line"></div>
+                </div>
+                <h3>Reputation &amp; Crisis Communication</h3>
+                <p>I build reputation management systems and crisis response structures that protect trust during high-pressure moments. This includes issue readiness, holding statements, FAQs, escalation flow, and stakeholder messaging.</p>
+                <div class="svc-deliverable"><strong>Includes:</strong> reputation management, crisis communication plan, issues management, stakeholder messaging, media response framework.</div>
+            </div>
+            <div class="svc-card" data-animate="fade-up" data-duration="slow">
+                <div class="svc-num">03</div>
+                <div class="svc-icon-wrap">
+                    <span class="svc-icon-roman">III</span>
+                    <div class="svc-icon-line"></div>
+                </div>
+                <h3>Executive &amp; Leadership Communication</h3>
+                <p>I support senior leaders with speeches, talking points, briefing notes, and interview preparation. The aim is clear executive communication across all internal and external engagements.</p>
+                <div class="svc-deliverable"><strong>Includes:</strong> executive communication, leadership messaging, speeches, talking points, media interview preparation.</div>
+            </div>
+            <div class="svc-card" data-animate="fade-up" data-duration="slow">
+                <div class="svc-num">04</div>
+                <div class="svc-icon-wrap">
+                    <span class="svc-icon-roman">IV</span>
+                    <div class="svc-icon-line"></div>
+                </div>
+                <h3>Campaign &amp; Advocacy Communication</h3>
+                <p>I design and run multi-channel communication campaigns for brand growth, behaviour change, and public engagement. I connect strategy, creative direction, distribution, and performance tracking.</p>
+                <div class="svc-deliverable"><strong>Includes:</strong> communication campaigns, advocacy communication, public engagement strategy, content strategy, performance tracking.</div>
+            </div>
+            <div class="svc-card" data-animate="fade-up" data-duration="slow">
+                <div class="svc-num">05</div>
+                <div class="svc-icon-wrap">
+                    <span class="svc-icon-roman">V</span>
+                    <div class="svc-icon-line"></div>
+                </div>
+                <h3>Media Relations &amp; Public Affairs</h3>
+                <p>I manage media engagement to secure credible coverage and keep narrative framing consistent. This includes pitching, media kits, spokesperson support, and public affairs messaging.</p>
+                <div class="svc-deliverable"><strong>Includes:</strong> media relations, public relations, public affairs messaging, narrative framing, spokesperson support.</div>
+            </div>
+            <div class="svc-card" data-animate="fade-up" data-duration="slow">
+                <div class="svc-num">06</div>
+                <div class="svc-icon-wrap">
+                    <span class="svc-icon-roman">VI</span>
+                    <div class="svc-icon-line"></div>
+                </div>
+                <h3>Digital Strategy &amp; Multimedia Production</h3>
+                <p>I build digital content systems and produce multimedia content — video, photography, design, and livestream — aligned to brand standards, platform fit, and audience needs.</p>
+                <div class="svc-deliverable"><strong>Includes:</strong> digital communication strategy, social media strategy, multimedia production, video production, livestream production, visual communication.</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════ PROJECTS ═══════════════════════════════════ -->
+<section class="section-wrap projects-section" id="projects">
+    <div class="projects-bg"></div>
+    <div class="section-inner">
+        <div class="s-header" data-animate="fade-up" data-duration="normal" data-delay="0">
+            <div class="s-label">
+                <span class="num">05</span>
+                <div class="bar"></div>
+                <span class="text">Selected Work</span>
+            </div>
+            <h2 class="s-title">Projects that delivered.</h2>
+            <p class="s-desc" style="color:var(--ink-60)">Each engagement was built around a clear brief, a defined outcome, and practical execution.</p>
+        </div>
+
+        <div class="projects-list">
+
+            <div class="proj-item" data-animate="fade-up" data-duration="slow">
+                <div class="proj-img">
+                    <img src="https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?w=800&q=85" alt="#TaxJusticeUG Campaign" loading="lazy">
+                    <div class="proj-img-overlay"></div>
+                    <span class="proj-badge">Advocacy</span>
+                </div>
+                <div class="proj-content">
+                    <div class="proj-meta">Project 01 · Strategic Advocacy Campaign</div>
+                    <h3>#TaxJusticeUG Campaign</h3>
+                    <p class="proj-desc">Designed an integrated advocacy communication strategy that translated complex tax policy into clear public messaging, aligned civil society voices, and introduced real-time social listening. Coalition tax proposals were formally submitted to MoFPED and Parliament's Finance Committee.</p>
+                    <div class="proj-tags">
+                        <span class="proj-tag">Strategy</span>
+                        <span class="proj-tag">Advocacy</span>
+                        <span class="proj-tag">Digital Campaign</span>
+                        <span class="proj-tag">Policy Communication</span>
+                    </div>
+                    <button class="proj-link" data-case="case-1">
+                        View case details <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="proj-item" data-animate="fade-up" data-duration="slow">
+                <div class="proj-img">
+                    <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&q=85" alt="Decolonising Public Health Toolkits" loading="lazy">
+                    <div class="proj-img-overlay"></div>
+                    <span class="proj-badge">Public Health</span>
+                </div>
+                <div class="proj-content">
+                    <div class="proj-meta">Project 02 · Strategic Advocacy Communications</div>
+                    <h3>Campaign Toolkits: Decolonising Public Health (ARMA)</h3>
+                    <p class="proj-desc">Developed a structured communication toolkit clarifying the policy narrative on African pharmaceutical sovereignty and aligning advocacy messaging across ARMA programme partners. Positioned the campaign around medical self-reliance and regional production capacity.</p>
+                    <div class="proj-tags">
+                        <span class="proj-tag">Strategy</span>
+                        <span class="proj-tag">Public Health Advocacy</span>
+                        <span class="proj-tag">Messaging</span>
+                        <span class="proj-tag">Toolkit Development</span>
+                    </div>
+                    <button class="proj-link" data-case="case-2">
+                        View case details <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="proj-item" data-animate="fade-up" data-duration="slow">
+                <div class="proj-img">
+                    <img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?w=800&q=85" alt="Seed Stories Documentary Photography" loading="lazy">
+                    <div class="proj-img-overlay"></div>
+                    <span class="proj-badge">Documentary</span>
+                </div>
+                <div class="proj-content">
+                    <div class="proj-meta">Project 03 · Visual Storytelling &amp; Field Documentation</div>
+                    <h3>Documentary Photography: Seed Stories</h3>
+                    <p class="proj-desc">Designed a field documentation plan prioritising authentic farmer narratives on indigenous seed stewardship. Conducted photography across Mityana, Soroti, and Tororo — connecting grassroots practice to national food sovereignty debates through the Seed Stories publication.</p>
+                    <div class="proj-tags">
+                        <span class="proj-tag">Documentary</span>
+                        <span class="proj-tag">Photography</span>
+                        <span class="proj-tag">Visual Storytelling</span>
+                        <span class="proj-tag">Agriculture</span>
+                    </div>
+                    <button class="proj-link" data-case="case-3">
+                        View case details <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="proj-item" data-animate="fade-up" data-duration="slow">
+                <div class="proj-img">
+                    <img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?w=800&q=85" alt="Agro-Youth Expo 2022" loading="lazy">
+                    <div class="proj-img-overlay"></div>
+                    <span class="proj-badge">Event Comms</span>
+                </div>
+                <div class="proj-content">
+                    <div class="proj-meta">Project 04 · Event Communications &amp; Visibility</div>
+                    <h3>Agro-Youth Expo 2022</h3>
+                    <p class="proj-desc">Developed an integrated event communication plan combining digital promotion, media outreach, and on-ground branding to position the expo as a high-value youth agriculture platform. Oversaw the event website, branding materials, and communication guides for teams and journalists.</p>
+                    <div class="proj-tags">
+                        <span class="proj-tag">Event Communications</span>
+                        <span class="proj-tag">Branding</span>
+                        <span class="proj-tag">Digital Campaign</span>
+                        <span class="proj-tag">Media Outreach</span>
+                    </div>
+                    <button class="proj-link" data-case="case-4">
+                        View case details <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="proj-item" data-animate="fade-up" data-duration="slow">
+                <div class="proj-img">
+                    <img src="https://images.unsplash.com/photo-1601933973783-43cf8a7d4c5f?w=800&q=85" alt="Budget Media Engagements" loading="lazy">
+                    <div class="proj-img-overlay"></div>
+                    <span class="proj-badge">Media Relations</span>
+                </div>
+                <div class="proj-content">
+                    <div class="proj-meta">Project 05 · Media Relations &amp; Public Affairs</div>
+                    <h3>Budget Media Engagements &amp; Post-Budget Dialogues (2022–2024)</h3>
+                    <p class="proj-desc">Institutionalised a media and digital engagement framework to improve post-budget dialogue visibility. Coordinated national media engagement with NTV, NBS, and Daily Monitor, introduced live-tweeting protocols, and provided journalists with briefing packs, raw footage, and story angles.</p>
+                    <div class="proj-tags">
+                        <span class="proj-tag">Media Relations</span>
+                        <span class="proj-tag">Public Affairs</span>
+                        <span class="proj-tag">Live Digital Coverage</span>
+                        <span class="proj-tag">Policy Communication</span>
+                    </div>
+                    <button class="proj-link" data-case="case-5">
+                        View case details <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════ TESTIMONIALS ═══════════════════════════════════ -->
+<section class="section-wrap testimonials-section" id="testimonials">
+    <div class="section-bg testi-bg"></div>
+    <div class="section-bg-overlay testi-bg-overlay"></div>
+    <div class="testi-animated-bg">
+        <div class="orb orb-1"></div>
+    </div>
+    <div class="section-inner">
+        <div class="s-header" data-animate="fade-up" data-duration="normal" data-delay="0">
+            <div class="s-label">
+                <span class="num">06</span>
+                <div class="bar"></div>
+                <span class="text">Testimonials</span>
+            </div>
+            <h2 class="s-title">What colleagues say.</h2>
+            <p class="s-desc" style="color:var(--ink-60)">From the people who worked closely with Hannington across organisations.</p>
+        </div>
+
+        <div class="testi-shell" data-animate="fade-up" data-duration="slow" data-delay="200">
+            <div class="testi-track" id="testiTrack">
+                <div class="testi-card" data-animate="fade-up" data-duration="slow">
+                    <div class="testi-mark">"</div>
+                    <p class="testi-text">Hannington is an incredibly self-starting professional with deep expertise in communications. He has an exceptional ability to navigate the constantly evolving communications landscape, blending his extensive knowledge with practical skills to create compelling and impactful content. His ability to understand and adapt to audience needs, along with his strategic thinking, allows him to craft messaging that resonates and drives results.</p>
+                    <div class="testi-meta">
+                        <div class="testi-avatar"><i class="fa-solid fa-user"></i></div>
+                        <div>
+                            <div class="testi-name">Herbert Kafeero, MBA</div>
+                            <div class="testi-role">Deputy Executive Director · SEATINI Uganda</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testi-card" data-animate="fade-up" data-duration="slow">
+                    <div class="testi-mark">"</div>
+                    <p class="testi-text">Hannington is a highly intelligent, innovative, and proactive professional who brings a strategic approach to his work. His keen attention to detail ensures that every communication output aligns with organisational objectives and effectively delivers key messages. With a strong command of emerging technologies, he has successfully implemented cutting-edge solutions that enhance information flow, engagement, and visibility.</p>
+                    <div class="testi-meta">
+                        <div class="testi-avatar"><i class="fa-solid fa-user"></i></div>
+                        <div>
+                            <div class="testi-name">Mark Mutumba</div>
+                            <div class="testi-role">Policy Analyst &amp; Fiscal Justice Advocate</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testi-nav">
+                <div class="t-dots" id="tDots"></div>
+                <div style="display:flex;gap:0.6rem">
+                    <button class="t-btn" id="tPrev" aria-label="Previous"><i class="fa-solid fa-arrow-left"></i></button>
+                    <button class="t-btn" id="tNext" aria-label="Next"><i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════ BOOKING ═══════════════════════════════════ -->
+<section class="section-wrap booking-section" id="booking">
+    <div class="section-bg booking-bg"></div>
+    <div class="section-bg-overlay booking-bg-overlay"></div>
+    <div class="booking-animated-bg">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+    </div>
+    <div class="section-inner">
+        <div class="s-header" data-animate="fade-up" data-duration="normal" data-delay="0">
+            <div class="s-label">
+                <span class="num">07</span>
+                <div class="bar"></div>
+                <span class="text">Book a Call</span>
+            </div>
+            <h2 class="s-title">Let's talk.</h2>
+        </div>
+
+        <div class="booking-grid">
+
+            <!-- LEFT: Info Card -->
+            <div class="booking-info-card" data-animate="fade-left" data-duration="slow" data-delay="200">
+                <div class="booking-info-card-header">
+                    <h3>What Working Together Looks Like</h3>
+                </div>
+                <div class="booking-info-rows">
+                    <div class="binfo-row">
+                        <div class="binfo-key">Format</div>
+                        <div class="binfo-val">We start with a focused 30-minute call to understand your context, pressure points, and what success needs to look like.</div>
+                    </div>
+                    <div class="binfo-row">
+                        <div class="binfo-key">Response Time</div>
+                        <div class="binfo-val">You will hear back from me within 24 hours with clear next steps and scheduling options.</div>
+                    </div>
+                    <div class="binfo-row">
+                        <div class="binfo-key">Availability</div>
+                        <div class="binfo-val">Monday to Friday, 9:00 AM to 6:00 PM EAT.</div>
+                    </div>
+                    <div class="binfo-row">
+                        <div class="binfo-key">Direct Contact</div>
+                        <div class="binfo-val">
+                            <a href="mailto:hannington610@gmail.com">hannington610@gmail.com</a><br>
+                            <a href="tel:+256751316295">+256 751 316 295</a>
+                        </div>
+                    </div>
+                    <div class="binfo-row">
+                        <div class="binfo-key">Connect</div>
+                        <div class="binfo-val">
+                            <div class="booking-socials">
+                                <a href="https://www.linkedin.com/in/owere-hannington" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                                <a href="https://x.com/HANNINGTONOWERE" target="_blank" rel="noopener" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+                                <a href="https://www.youtube.com/@owerehanningtonpatrick2625" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                                <a href="https://wa.me/256751316295" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="binfo-micro">If timing is tight, flag urgency in your message.</div>
+            </div>
+
+            <!-- RIGHT: Form Card -->
+            <div class="booking-form-card" data-animate="fade-right" data-duration="slow" data-delay="350">
+                <div class="form-card-title">Start the Conversation</div>
+                <p class="form-card-sub">Share a few details about your brief. I review every request personally.</p>
+
+                <!-- SUCCESS STATE -->
+                <div id="formSuccess" style="display:none; text-align:center; padding: 3rem 1rem;">
+                    <div style="width:56px;height:56px;border-radius:50%;background:rgba(192,77,42,0.15);border:1px solid var(--terracotta);display:flex;align-items:center;justify-content:center;margin:0 auto 1.5rem;font-size:1.4rem;color:var(--terracotta);">
+                        <i class="fa-solid fa-check"></i>
+                    </div>
+                    <div style="font-family:'Playfair Display',serif;font-size:1.3rem;font-weight:800;color:var(--white);margin-bottom:0.6rem;">Message Received</div>
+                    <p style="font-size:0.9rem;color:rgba(255,255,255,0.5);line-height:1.7;">Thank you for reaching out. I'll review your brief and get back to you within 24 hours with clear next steps.</p>
+                </div>
+
+                <form id="contactForm" action="https://formspree.io/f/xykdbqoz" method="POST">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Full Name</label>
+                            <input type="text" name="full_name" placeholder="Your full name" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Email Address</label>
+                            <input type="email" name="email" placeholder="you@organization.com" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Organization</label>
+                        <input type="text" name="organization" placeholder="Organization, institution, or project">
+                    </div>
+                    <div class="form-group">
+                        <label>Service Interest</label>
+                        <select name="service_interest" required>
+                            <option value="">Select the area you need support in</option>
+                            <option>Strategic communications strategy</option>
+                            <option>Executive and leadership communication</option>
+                            <option>Reputation and crisis communication</option>
+                            <option>Stakeholder engagement</option>
+                            <option>Campaigns and advocacy communication</option>
+                            <option>Digital strategy and multimedia production</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Brief Description</label>
+                        <textarea name="brief_description" placeholder="What is happening, who you need to reach, and what outcome you want." required></textarea>
+                    </div>
+                    <!-- Honeypot spam trap — hidden from real users -->
+                    <input type="text" name="_gotcha" style="display:none">
+                    <button type="submit" class="btn-submit" id="submitBtn">
+                        Send Request <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                    <div id="formError" style="display:none;margin-top:1rem;padding:0.8rem 1rem;background:rgba(192,77,42,0.12);border:1px solid rgba(192,77,42,0.3);color:rgba(255,255,255,0.7);font-size:0.82rem;line-height:1.5;">
+                        Something went wrong. Please try again or email me directly at <a href="mailto:hannington610@gmail.com" style="color:var(--terra-light);">hannington610@gmail.com</a>
+                    </div>
+                </form>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════ FOOTER ═══════════════════════════════════ -->
+<footer data-animate="fade-up" data-duration="normal" data-delay="0">
+    <div class="footer-inner">
+        <div>
+            <div class="footer-brand">Owere Hannington Patrick</div>
+            <div class="footer-copy">&copy; 2026 · Strategic Communication Expert · All rights reserved.</div>
+        </div>
+        <div class="footer-socials">
+            <a href="https://www.linkedin.com/in/owere-hannington" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://x.com/HANNINGTONOWERE" target="_blank" rel="noopener" aria-label="X / Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="https://www.youtube.com/@owerehanningtonpatrick2625" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="https://wa.me/256751316295" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+    </div>
+</footer>
+
+<!-- ═══════════════════════════════════ MODAL ═══════════════════════════════════ -->
+<div class="modal-overlay" id="caseModal">
+    <div class="modal">
+        <div class="modal-hdr">
+            <div>
+                <h2 id="caseTitle"></h2>
+                <div class="modal-sub" id="caseSub"></div>
+            </div>
+            <button class="modal-close" id="closeModal" type="button">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+        <div class="modal-body" id="caseBody"></div>
+    </div>
+</div>
+
+<script>
+    // ─── NAV scroll class ───
+    const nav = document.getElementById('mainNav');
+    window.addEventListener('scroll', () => {
+        nav.classList.toggle('scrolled', window.scrollY > 60);
+    });
+    // Force scrolled on load since nav is transparent
+    nav.classList.add('scrolled');
+
+    // ─── Hero BG loaded ───
+    window.addEventListener('load', () => {
+        document.getElementById('heroBg').classList.add('loaded');
+    });
+
+    // ─── Smooth scroll ───
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+        a.addEventListener('click', e => {
+            e.preventDefault();
+            const t = document.querySelector(a.getAttribute('href'));
+            if (t) t.scrollIntoView({ behavior: 'smooth' });
+        });
+    });
+
+    // ─── Active nav ───
+    const navLinks = [...document.querySelectorAll('.nav-links a')];
+    const sections = ['about','impact','approach','services','projects','testimonials','booking']
+        .map(id => document.getElementById(id)).filter(Boolean);
+
+    const navObs = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                navLinks.forEach(a => a.classList.remove('active'));
+                const link = navLinks.find(a => a.getAttribute('href') === '#' + entry.target.id);
+                if (link) link.classList.add('active');
+            }
+        });
+    }, { threshold: 0.3, rootMargin: '-15% 0px -70% 0px' });
+
+    sections.forEach(s => navObs.observe(s));
+
+    // ─── SCROLL ANIMATION SYSTEM (data-animate) ───
+    const animObs = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                animObs.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+    // Observe all elements with data-animate
+    document.querySelectorAll('[data-animate]').forEach(el => animObs.observe(el));
+
+    // ─── Staggered delays per group ───
+    // stat cards
+    document.querySelectorAll('.stat-card').forEach((el, i) => {
+        el.style.transitionDelay = `${i * 70}ms`;
+    });
+    // service cards
+    document.querySelectorAll('.svc-card').forEach((el, i) => {
+        el.style.transitionDelay = `${i * 85}ms`;
+    });
+    // step items
+    document.querySelectorAll('.step-item').forEach((el, i) => {
+        el.style.transitionDelay = `${i * 90}ms`;
+    });
+    // project items
+    document.querySelectorAll('.proj-item').forEach((el, i) => {
+        el.style.transitionDelay = `${i * 110}ms`;
+    });
+    // testimonial cards
+    document.querySelectorAll('.testi-card').forEach((el, i) => {
+        el.style.transitionDelay = `${i * 120}ms`;
+    });
+
+    // ─── Animate about body paragraphs ───
+    document.querySelectorAll('.about-body p').forEach((el, i) => {
+        el.setAttribute('data-animate', 'fade-up');
+        el.setAttribute('data-duration', 'normal');
+        el.style.transitionDelay = `${200 + i * 100}ms`;
+        animObs.observe(el);
+    });
+
+    // ─── Animate credential blocks ───
+    document.querySelectorAll('.cred-block').forEach((el, i) => {
+        el.setAttribute('data-animate', 'slide-up-sm');
+        el.setAttribute('data-duration', 'normal');
+        el.style.transitionDelay = `${300 + i * 130}ms`;
+        animObs.observe(el);
+    });
+
+    // ─── Animate booking info rows ───
+    document.querySelectorAll('.binfo-row').forEach((el, i) => {
+        el.setAttribute('data-animate', 'fade-up');
+        el.setAttribute('data-duration', 'normal');
+        el.style.transitionDelay = `${350 + i * 80}ms`;
+        animObs.observe(el);
+    });
+    document.querySelector('.binfo-micro')?.setAttribute('data-animate', 'fade-in') && animObs.observe(document.querySelector('.binfo-micro'));
+
+    // ─── Animate form groups ───
+    document.querySelectorAll('.form-group').forEach((el, i) => {
+        el.setAttribute('data-animate', 'fade-up');
+        el.setAttribute('data-duration', 'fast');
+        el.style.transitionDelay = `${420 + i * 65}ms`;
+        animObs.observe(el);
+    });
+    const formRow = document.querySelector('.form-row');
+    if (formRow) {
+        formRow.setAttribute('data-animate', 'fade-up');
+        formRow.setAttribute('data-duration', 'fast');
+        formRow.style.transitionDelay = '420ms';
+        animObs.observe(formRow);
+    }
+
+    // ─── Animate proj-content inner elements ───
+    document.querySelectorAll('.proj-meta, .proj-content h3, .proj-desc, .proj-tags, .proj-link').forEach((el, i) => {
+        el.setAttribute('data-animate', 'fade-up');
+        el.setAttribute('data-duration', 'normal');
+        el.style.transitionDelay = `${80 + i * 70}ms`;
+        animObs.observe(el);
+    });
+
+    // ─── Counter animation ───
+    let countersRun = false;
+    const counterObs = new IntersectionObserver(entries => {
+        if (entries[0].isIntersecting && !countersRun) {
+            countersRun = true;
+            document.querySelectorAll('.counter').forEach(el => {
+                const target = parseInt(el.dataset.target);
+                const suffix = el.dataset.suffix || '';
+                const isDecimal = el.dataset.decimal === 'true';
+                const dur = 1200;
+                const start = performance.now();
+                const run = now => {
+                    const p = Math.min((now - start) / dur, 1);
+                    const e = 1 - Math.pow(1 - p, 3);
+                    const val = Math.round(target * e);
+                    el.textContent = isDecimal ? (val / 10).toFixed(1) + suffix : val + suffix;
+                    if (p < 1) requestAnimationFrame(run);
+                };
+                requestAnimationFrame(run);
+            });
+        }
+    }, { threshold: 0.3 });
+
+    const impactSec = document.getElementById('impact');
+    if (impactSec) counterObs.observe(impactSec);
+
+    // ─── Testimonial slider ───
+    const track = document.getElementById('testiTrack');
+    const cards = track ? [...track.querySelectorAll('.testi-card')] : [];
+    const dotsWrap = document.getElementById('tDots');
+    let tIdx = 0;
+
+    function cpv() { return window.innerWidth < 900 ? 1 : 2; }
+    function maxIdx() { return Math.max(0, cards.length - cpv()); }
+
+    function buildDots() {
+        dotsWrap.innerHTML = '';
+        const max = maxIdx();
+        for (let i = 0; i <= max; i++) {
+            const d = document.createElement('div');
+            d.className = 't-dot' + (i === tIdx ? ' active' : '');
+            d.addEventListener('click', () => { tIdx = i; go(); });
+            dotsWrap.appendChild(d);
+        }
+    }
+
+    function go() {
+        tIdx = Math.max(0, Math.min(tIdx, maxIdx()));
+        const cw = cards[0] ? cards[0].getBoundingClientRect().width : 0;
+        track.scrollTo({ left: (cw + 24) * tIdx, behavior: 'smooth' });
+        buildDots();
+    }
+
+    document.getElementById('tPrev').addEventListener('click', () => { tIdx = Math.max(0, tIdx - 1); go(); });
+    document.getElementById('tNext').addEventListener('click', () => { tIdx = Math.min(maxIdx(), tIdx + 1); go(); });
+    window.addEventListener('resize', () => { tIdx = Math.min(tIdx, maxIdx()); go(); });
+    buildDots();
+
+    // ─── Case Modal ───
+    const cases = {
+        "case-1": {
+            title: "#TaxJusticeUG Campaign",
+            sub: "Strategic Advocacy Campaign",
+            challenge: "Public understanding of tax justice in Uganda was low, and technical policy proposals from civil society were not translating into broad public engagement or policy traction.",
+            approach: "Designed an integrated advocacy communication strategy that translated technical tax proposals into clear public messaging, aligned civil society voices, and built a unified narrative. Introduced social listening via Brand24 to track sentiment and media pickup in real time.",
+            execution: "Led campaign rollout across digital platforms, supported coalition submissions to MoFPED and Parliament's Finance Committee, and deployed messaging toolkits and content calendars to maintain consistency across partners.",
+            results: [ { k: "1.2M+", l: "Avg social media impressions per campaign cycle" }, { k: "35%", l: "Increase in hashtag engagement over baseline" }, { k: "2", l: "Policy submissions to MoFPED & Parliament" } ]
+        },
+        "case-2": {
+            title: "Campaign Toolkits: Decolonising Public Health (ARMA)",
+            sub: "Strategic Advocacy Communications",
+            challenge: "The ARMA programme needed a clear communication position on African pharmaceutical sovereignty following COVID-19 supply disruptions. Messaging across partners was fragmented and lacked a strong narrative anchor.",
+            approach: "Developed a structured communication toolkit that clarified the policy narrative and aligned advocacy messaging across stakeholders. Positioned the campaign around medical self-reliance and regional production capacity.",
+            execution: "Mapped communication pathways, developed message guides and hashtag strategy, and produced tone and framing guidance for partners. The toolkit supported coordinated advocacy on harmful tax incentives and illicit financial flows affecting health systems.",
+            results: [ { k: "100%", l: "Toolkit adoption across ARMA partner comms" }, { k: "40%", l: "Increase in campaign message consistency" }, { k: "3+", l: "Regional policy forums referencing advocacy materials" } ]
+        },
+        "case-3": {
+            title: "Documentary Photography: Seed Stories",
+            sub: "Visual Storytelling & Field Documentation",
+            challenge: "Evidence on indigenous seed stewardship in Uganda was largely technical and text-heavy, limiting its influence in policy and public discourse. The publication required strong visual storytelling grounded in real farmer experiences.",
+            approach: "Designed a field documentation plan prioritising authentic farmer narratives and visual proof of traditional seed systems, connecting grassroots practice to national food sovereignty debates.",
+            execution: "Conducted field photography across Mityana, Soroti, and Tororo, capturing high-resolution documentary images of seed preservation practices and farmer profiles. Visuals integrated into the Seed Stories publication for policy advocacy and public engagement.",
+            results: [ { k: "100+", l: "Documentary photographs produced and curated" }, { k: "National", l: "& regional policy distribution" }, { k: "Multiple", l: "Advocacy outputs reusing visual assets" } ]
+        },
+        "case-4": {
+            title: "Agro-Youth Expo 2022",
+            sub: "Event Communications & Visibility Management",
+            challenge: "The Agro-Youth Expo needed strong national visibility to attract young agripreneurs and partners. Previous outreach efforts had struggled with fragmented messaging and limited digital traction.",
+            approach: "Developed an integrated event communication plan combining digital promotion, media outreach, and on-ground branding to position the expo as a high-value youth agriculture platform.",
+            execution: "Oversaw event website, branding materials, and communication guides for implementing teams and journalists. Targeted digital campaigns and media engagement deployed to drive attendance and coverage.",
+            results: [ { k: "5,000+", l: "Participants reached during the expo" }, { k: "50%", l: "Increase in digital engagement vs prior cycle" }, { k: "National", l: "Media coverage secured across major outlets" } ]
+        },
+        "case-5": {
+            title: "Budget Media Engagements & Post-Budget Dialogues (2022–2024)",
+            sub: "Media Relations & Public Affairs",
+            challenge: "Post-budget dialogues required stronger media penetration and more consistent fiscal reporting. Previous engagements lacked structured digital amplification and coordinated journalist support.",
+            approach: "Institutionalised a media and digital engagement framework to improve visibility and message pickup. Prioritised proactive media relations and real-time digital coverage.",
+            execution: "Coordinated national media engagement with NTV, NBS, and Daily Monitor. Introduced live-tweeting protocols and tweet guides. Provided journalists with briefing packs, raw footage, and story angles. Supported EALA coordination on domestic resource mobilisation narratives.",
+            results: [ { k: "1M+", l: "Annual audience reach across media platforms" }, { k: "Double-digit", l: "YoY growth in dialogue visibility on X" }, { k: "3+", l: "National & regional media houses engaged" } ]
+        }
+    };
+
+    const modal = document.getElementById('caseModal');
+    const caseTitle = document.getElementById('caseTitle');
+    const caseSub = document.getElementById('caseSub');
+    const caseBody = document.getElementById('caseBody');
+
+    function openCase(id) {
+        const c = cases[id];
+        if (!c) return;
+        caseTitle.textContent = c.title;
+        caseSub.textContent = c.sub;
+        caseBody.innerHTML = `
+            <div class="case-grid">
+                <div class="case-block"><div class="case-label">Challenge</div><div class="case-text">${c.challenge}</div></div>
+                <div class="case-block"><div class="case-label">Approach</div><div class="case-text">${c.approach}</div></div>
+                <div class="case-block full"><div class="case-label">Execution</div><div class="case-text">${c.execution}</div></div>
+            </div>
+            <div class="case-kpis">
+                ${c.results.map(r => `<div class="kpi"><strong>${r.k}</strong><span>${r.l}</span></div>`).join('')}
+            </div>`;
+        modal.classList.add('open');
+        document.body.style.overflow = 'hidden';
+    }
+
+    function closeCase() {
+        modal.classList.remove('open');
+        document.body.style.overflow = '';
+    }
+
+    document.querySelectorAll('[data-case]').forEach(btn => btn.addEventListener('click', () => openCase(btn.dataset.case)));
+    document.getElementById('closeModal').addEventListener('click', closeCase);
+    modal.addEventListener('click', e => { if (e.target === modal) closeCase(); });
+    window.addEventListener('keydown', e => { if (e.key === 'Escape') closeCase(); });
+
+    // ─── Form — Formspree async submission ───
+    const contactForm = document.getElementById('contactForm');
+    const submitBtn = document.getElementById('submitBtn');
+    const formSuccess = document.getElementById('formSuccess');
+    const formError = document.getElementById('formError');
+
+    contactForm.addEventListener('submit', async (e) => {
+        e.preventDefault();
+
+        // Button loading state
+        submitBtn.disabled = true;
+        submitBtn.innerHTML = '<i class="fa-solid fa-circle-notch fa-spin"></i> Sending…';
+        formError.style.display = 'none';
+
+        try {
+            const response = await fetch(contactForm.action, {
+                method: 'POST',
+                body: new FormData(contactForm),
+                headers: { 'Accept': 'application/json' }
+            });
+
+            if (response.ok) {
+                // Show success, hide form
+                contactForm.style.display = 'none';
+                formSuccess.style.display = 'block';
+            } else {
+                const data = await response.json();
+                throw new Error(data?.errors?.map(err => err.message).join(', ') || 'Submission failed');
+            }
+        } catch (err) {
+            // Show error, reset button
+            formError.style.display = 'block';
+            submitBtn.disabled = false;
+            submitBtn.innerHTML = 'Send Request <i class="fa-solid fa-arrow-right"></i>';
+        }
+    });
+
+    // ─── Parallax on projects section ───
+    const projBg = document.querySelector('.projects-bg');
+    if (projBg) {
+        window.addEventListener('scroll', () => {
+            const rect = projBg.parentElement.getBoundingClientRect();
+            const scrolled = -rect.top * 0.3;
+            projBg.style.transform = `translateY(${scrolled}px)`;
+        }, { passive: true });
+    }
+</script>
+</body>
+</html>
